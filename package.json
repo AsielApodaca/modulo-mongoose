@@ -1,0 +1,28 @@
+{
+  "name": "modulo-mongoose",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AsielApodaca/modulo-mongoose.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AsielApodaca/modulo-mongoose/issues"
+  },
+  "homepage": "https://github.com/AsielApodaca/modulo-mongoose#readme",
+  "dependencies": {
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
